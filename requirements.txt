@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+imbalanced-learn
+pickle-mixin
+plotly
+requests
